@@ -165,13 +165,13 @@ Testing a printout
 
 Hopefully your printer is now happily connected to the backend server. Let's get printing things!
 
-The first thing to do is determine your printer URL. Visit the backend server at http://printer.gofreerange.com/printers and you should see the information about your printer.
+The first thing to do is determine your printer URL. Visit the backend server at [http://printer.gofreerange.com/printers](http://printer.gofreerange.com/printers) and you should see the information about your printer.
 
 [[images/30_printer_url.png]]
 
 We're going to set you up with the "printer mail" demonstration app, and for that we need your print URL. Right click and copy it to your clipboard.
 
-Next, visit the printer mail app at http://printer-mail.herokuapp.com.
+Next, visit the printer mail app at [http://printer-mail.herokuapp.com](http://printer-mail.herokuapp.com).
 
 [[images/31_printer_mail.png]]
 
@@ -179,7 +179,7 @@ Register your printer with a nickname, and paste the print URL below it. You can
 
 [[images/32_register_printer.png]]
 
-Once your printer is registered, you (or other people) can send messages to it by visiting the URL like http://printer-mail.herokuapp.com/send/freerange.
+Once your printer is registered, you (or other people) can send messages to it by visiting the URL like [http://printer-mail.herokuapp.com/send/freerange](http://printer-mail.herokuapp.com/send/freerange).
 
 [[images/33_send_message.png]]
 
@@ -189,10 +189,8 @@ Fill in whatever text you like; this is just a test after all. Then click send.
 
 After a few seconds (once the backend has finished processing the message), you should see the printer download the message and the green LED turn on.
 
-Press the button!
+[Press the button!](https://vimeo.com/39975287)
 
-<video src="https://vimeo.com/39975287/download?t=1333926996&v=92436702&s=e47af4609cb7fea096602811a2efe912" width="640" height="360" controls="true"></video>
-
-<iframe src="http://player.vimeo.com/video/39975287?byline=0" width="640" height="360" frameborder="0"></iframe>
+(Alas github wikis don't let me embed that video.)
 
 [[images/35_message_arrives.JPG]]
