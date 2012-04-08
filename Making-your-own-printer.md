@@ -164,4 +164,7 @@ Finally, plug in an ethernet cable which is connected to your network, and plug 
 [[images/32_register_printer.png]]
 [[images/33_send_message.png]]
 [[images/34_message_sent.png]]
+
+<iframe src="http://player.vimeo.com/video/39975287?byline=0" width="640" height="360" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+
 [[images/35_message_arrives.JPG]]
