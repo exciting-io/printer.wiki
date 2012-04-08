@@ -39,6 +39,20 @@ Then mount the ethernet shield on top of the main Arduino board, making sure tha
 
 [[images/4_ethernet_shield_in_place.JPG]]
 
+Load the sketch
+----------
+
+You'll need to load the printer software (the 'sketch' in Arduino parlance) onto the Arduino.
+
+You can [find the sketch here](https://github.com/freerange/printer/blob/master/printer.ino)
+
+[[images/arduino_sketch.png]]
+
+You should change the MAC address near the top of the sketch, but otherwise you shouldn't *need* to change anything else (although, of course, you can).
+
+Use the Arduino software to upload the sketch to your Arduino, then disconnect it from the computer.
+
+
 Building the circuit
 ---------------
 
