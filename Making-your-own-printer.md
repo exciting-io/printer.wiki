@@ -32,6 +32,7 @@ First, make sure your MicroSD card is FAT formatted and has at least 150k of spa
 [[images/2_sdcard.JPG]]
 
 Insert the card into the ethernet shield, until it clicks in.
+
 [[images/3_sdcard_inserted.JPG]]
 
 Then mount the ethernet shield on top of the main Arduino board, making sure that all the pins are nicely seated. I had to slightly coax some of the pins on my shield when I first received it -- as always, be patient and eventually it will happily slot into place.
