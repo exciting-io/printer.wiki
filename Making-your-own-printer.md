@@ -2,9 +2,10 @@ So, you want to make your own printer? Great stuff.
 
 There are plenty of ways of putting one together with various different Arduinos (or indeed other controller boards), but this guide will use the simplest configuration. If you have more Arduino experience, feel free to adapt this to your own components.
 
-Here's what you need:
+Components
+---------
 
-[[/images/1_components.JPG]]
+Here's what you need:
 
 * Printer (including paper and connecting wires)
 * Arduino Uno R3
@@ -18,6 +19,8 @@ Here's what you need:
 * One three-pin header, and one two-pin header -- I've used angled ones, but you don't need to, and you can also substitute normal breadboard wires too
 * Power adaptor socket -- we need to supply power directly to the board
 * 5V power adaptor (not pictured)
+
+[[/images/1_components.JPG]]
 
 You can probably substitute a bunch of this stuff if you don't have quite the right resistors, LEDs or wires.
 
@@ -34,6 +37,9 @@ Insert the card into the ethernet shield, until it clicks in.
 Then mount the ethernet shield on top of the main Arduino board, making sure that all the pins are nicely seated. I had to slightly coax some of the pins on my shield when I first received it -- as always, be patient and eventually it will happily slot into place.
 
 [[images/4_ethernet_shield_in_place.JPG]]
+
+Building the circuit
+---------------
 
 Next, go to your breadboard. We're going to wire up the button first. This is the button that you'll press when there's some data ready to be printed.
 
@@ -82,6 +88,9 @@ All the major components are in place, and your board should look a bit like thi
 
 [[images/14_board_overview.JPG]]
 
+Adding wires
+---------
+
 Because the printer draws quite a bit of current when actually printing, we're going to supply power directly to it, rather than from the Arduino. This power socket will let us plug a 5V adaptor directly to the breadboard, and we'll use some breadboard wires to bring the power to the Arduino later.
 
 [[images/15_power.JPG]]
@@ -106,6 +115,10 @@ This is what your finished board should look like.
 
 [[images/20_finished_board.JPG]]
 [[images/21_finished_board_overhead.JPG]]
+
+
+Connecting to the Arduino
+----------------------
 
 Lets start connecting up to the Arduino.
 
