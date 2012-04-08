@@ -191,6 +191,6 @@ After a few seconds (once the backend has finished processing the message), you 
 
 Press the button!
 
-<iframe src="http://player.vimeo.com/video/39975287?byline=0" width="640" height="360" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
+<iframe src="http://player.vimeo.com/video/39975287?byline=0" width="640" height="360" frameborder="0"></iframe>
 
 [[images/35_message_arrives.JPG]]
