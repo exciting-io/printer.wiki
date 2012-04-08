@@ -141,6 +141,10 @@ Last but not least, connect the power wires to the Vin and ground pins on the fa
 
 [[images/26_power_wires_in_arduino.JPG]]
 
+
+Connecting the printer
+---------------
+
 Now we're ready to connect the printer to the board. Firstly connect the power and data cables into the back of the printer
 
 [[images/27_printer_cables_in_printer.JPG]]
