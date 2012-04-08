@@ -157,13 +157,39 @@ Finally, plug in an ethernet cable which is connected to your network, and plug 
 
 [[images/29_powered_on_and_ready.JPG]]
 
+What you should see when it's running is the centre (orange in this case) LED blinking every 10 seconds. If the printer cannot connect to the server, the red LED will flash five times. When some data is ready to be printed, the orange LED will light as it is downloading, and then the green LED will stay on until the button is pressed.
 
+
+Testing a printout
+-----------------
+
+Hopefully your printer is now happily connected to the backend server. Let's get printing things!
+
+The first thing to do is determine your printer URL. Visit the backend server at http://printer.gofreerange.com/printers and you should see the information about your printer.
 
 [[images/30_printer_url.png]]
+
+We're going to set you up with the "printer mail" demonstration app, and for that we need your print URL. Right click and copy it to your clipboard.
+
+Next, visit the printer mail app at http://printer-mail.herokuapp.com.
+
 [[images/31_printer_mail.png]]
+
+Register your printer with a nickname, and paste the print URL below it. You can choose any nickname you like, although it's probably best to choose a short word without any phrases or punctuation (it's only a demo app and so it's not hugely robust!).
+
 [[images/32_register_printer.png]]
+
+Once your printer is registered, you (or other people) can send messages to it by visiting the URL like http://printer-mail.herokuapp.com/send/freerange.
+
 [[images/33_send_message.png]]
+
+Fill in whatever text you like; this is just a test after all. Then click send.
+
 [[images/34_message_sent.png]]
+
+After a few seconds (once the backend has finished processing the message), you should see the printer download the message and the green LED turn on.
+
+Press the button!
 
 <iframe src="http://player.vimeo.com/video/39975287?byline=0" width="640" height="360" frameborder="0" webkitAllowFullScreen mozallowfullscreen allowFullScreen></iframe>
 
