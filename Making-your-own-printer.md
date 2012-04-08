@@ -1,3 +1,149 @@
-So, you want to make your own printer?
+So, you want to make your own printer? Great stuff.
+
+There are plenty of ways of putting one together with various different Arduinos (or indeed other controller boards), but this guide will use the simplest configuration. If you have more Arduino experience, feel free to adapt this to your own components.
+
+Here's what you need:
 
 [[/images/1_components.JPG]]
+
+* Printer (including paper and connecting wires)
+* Arduino Uno R3
+* Arduino ethernet shield (including MicroSD card slot)
+* A small breadboard
+* MicroSD card (FAT formatted; any size will do)
+* Three LEDS
+* Two 10k ohm resistors (brown-black-orange)
+* A push-button switch
+* A bunch of breadboard and jumper wires -- I've used jumper wires to keep the breadboard tidy, but you can use normal breadboard wires for everything if you like
+* One three-pin header, and one two-pin header -- I've used angled ones, but you don't need to, and you can also substitute normal breadboard wires too
+* Power adaptor socket -- we need to supply power directly to the board
+* 5V power adaptor (not pictured)
+
+You can probably substitute a bunch of this stuff if you don't have quite the right resistors, LEDs or wires.
+
+Get the Arduino ready
+---------
+
+First, make sure your MicroSD card is FAT formatted and has at least 150k of spare space on it. I only had a 1GB one lying around, but really the best thing would be to find a small capacity one and wipe it clean.
+
+[[images/2_sdcard.JPG]]
+
+Insert the card into the ethernet shield, until it clicks in.
+[[images/3_sdcard_inserted.JPG]]
+
+Then mount the ethernet shield on top of the main Arduino board, making sure that all the pins are nicely seated. I had to slightly coax some of the pins on my shield when I first received it -- as always, be patient and eventually it will happily slot into place.
+
+[[images/4_ethernet_shield_in_place.JPG]]
+
+Next, go to your breadboard. We're going to wire up the button first. This is the button that you'll press when there's some data ready to be printed.
+
+Put it at the end of the breadboard, and make sure it's firmly seated.
+
+[[images/5_button.JPG]]
+
+We need to deal with three of the four pins on the button. Firstly, we're going to wire the one nearest us and the edge of the board to the positive voltage rail of the breadboard.
+
+[[images/6_button_to_positive.JPG]]
+
+As I mentioned above, I've used jumper wires to keep this (relatively) neat, but you can make the connection directly with a breadboard wire should you wish.
+
+Next, we wire up the other button pin on our side to the ground rail of the breadboard, via one of the 10k resistors.
+
+[[images/7_button_to_ground.JPG]]
+
+We'll deal with the third pin of the button when it's time to wire up the board to the Arduino.
+
+Now, lets get the LEDs ready. I've used three LEDs for each of the available signals that the Arduino is going to provide (ready, downloading, and error). You can, of course, use whatever colours you like. Technically you only need the ready LED (green in this guide), so you can tell when a printout is pending.
+
+We're going to connect the LED cathode (-) to the side of the breadboard that's closest to use, so the anode (+, the longer leg) is closer to the voltage and ground rails we'll be using.
+
+[[images/8_led_anode.JPG]]
+
+You can connect all three LEDs in this way. I've spaced the LEDs out slightly here.
+
+[[images/9_leds.JPG]]
+
+Next we need to connect the LED cathodes to the ground rail via another 10k resistor. Rather than connecting each LED individually, we can connect all of the cathodes together to a single resistor, and connect that to ground.
+
+[[images/10_leds_to_ground.JPG]]
+[[images/11_leds_to_ground.JPG]]
+
+With the button and LED in place, we can move on the connection for the printer itself. The data cable requires three pins (transmit, receive and ground), while the power cable only requires two.
+
+[[images/12_printer_headers.JPG]]
+
+I've used angled headers, but you can use straight headers, or just use breadboard wires directly if you like.
+
+[[images/13_printer_header_wiring.JPG]]
+
+We need to wire the ground pin from the data header to our ground rail, and the positive and ground pins for the power header to the corresponding rails.
+
+All the major components are in place, and your board should look a bit like this now.
+
+[[images/14_board_overview.JPG]]
+
+Because the printer draws quite a bit of current when actually printing, we're going to supply power directly to it, rather than from the Arduino. This power socket will let us plug a 5V adaptor directly to the breadboard, and we'll use some breadboard wires to bring the power to the Arduino later.
+
+[[images/15_power.JPG]]
+
+Next we can start adding the wires that will connect our circuit to the Arduino. Firstly, the wire for the button, which should be connected to the  pin opposite the resistor across the button.
+
+[[images/16_button_wire.JPG]]
+
+Each of the LEDs needs a wire connected to the anode.
+
+[[images/17_led_wires.JPG]]
+
+Finally, the printer data connection needs two wires. The printer cable uses green, yellow and black; I've kept those colours consistent, so the green breadboard wire should be leftmost, and the yellow wire in the middle.
+
+[[images/18_printer_wires.JPG]]
+
+Finally we add two wires to the power rail, for bringing power from the breadboard to the Arduino.
+
+[[images/19_board_power_wires.JPG]]
+
+This is what your finished board should look like.
+
+[[images/20_finished_board.JPG]]
+[[images/21_finished_board_overhead.JPG]]
+
+Lets start connecting up to the Arduino.
+
+[[images/22_board_with_arduino.JPG]]
+
+If you haven't edited the sketch, the button wire should be connected to digital pin 3 of the Arduino.
+
+[[images/23_button_wire_in_pin_3.JPG]]
+
+Pin 4 of the ethernet shield is in use by the MicroSD card, so the LED wires should be connected to digital pins 5, 6 and 7.
+
+[[images/24_led_wires_in_arduino.JPG]]
+
+The printer wires should be connected to digital pins 8 (green) and 9 (yellow).
+
+[[images/25_printer_wires_in_arduino.JPG]]
+
+Last but not least, connect the power wires to the Vin and ground pins on the far side of the Arduino.
+
+[[images/26_power_wires_in_arduino.JPG]]
+
+Now we're ready to connect the printer to the board. Firstly connect the power and data cables into the back of the printer
+
+[[images/27_printer_cables_in_printer.JPG]]
+
+And then connect the cables to the headers (or wires) on the board. Make sure to get them the right way round!
+
+[[images/28_printer_cables_in_board.JPG]]
+
+Finally, plug in an ethernet cable which is connected to your network, and plug in the power, and after a few seconds while everything initialises, you should be ready to go!
+
+[[images/29_powered_on_and_ready.JPG]]
+
+
+
+[[images/30_printer_url.png]]
+[[images/31_printer_mail.png]]
+[[images/32_register_printer.png]]
+[[images/33_send_message.png]]
+[[images/34_message_sent.png]]
+[[images/35_message_arrives.JPG]]
