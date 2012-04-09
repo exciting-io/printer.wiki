@@ -1,4 +1,4 @@
-Welcome to the [Printer](/) wiki!
+Welcome to the [Printer](https://github.com/freerange/printer) wiki!
 
 [[images/29_powered_on_and_ready.JPG]]
 
