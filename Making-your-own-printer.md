@@ -52,7 +52,9 @@ You can [find the sketch here](https://github.com/freerange/printer/blob/master/
 
 You should change the MAC address near the top of the sketch, but otherwise you shouldn't *need* to change anything else (although, of course, you can).
 
-Use the Arduino software to upload the sketch to your Arduino, then disconnect it from the computer.
+You may also need to install the the [Bounce](http://www.arduino.cc/playground/Code/Bounce) arduino library, which makes the button more reliable. This should be placed in your Arduino libraries directory, and you may need to restart the Arduino IDE before it recognises that it is available.
+
+Once you're ready, use the Arduino software to upload the sketch to your Arduino, then disconnect it from the computer.
 
 
 Building the circuit
