@@ -9,7 +9,7 @@ Components
 
 Here's what you need:
 
-* Printer (including paper and connecting wires)
+* Printer (including paper and connecting wires) (available from [adafruit][], [sparkfun][], [proto-pic][]...)
 * Arduino Uno R3
 * Arduino ethernet shield (including MicroSD card slot)
 * A small breadboard
@@ -212,3 +212,8 @@ After a few seconds (once the backend has finished processing the message), you 
 (Alas github wikis don't let me embed that video.)
 
 [[images/35_message_arrives.JPG]]
+
+
+[adafruit]: https://www.adafruit.com/products/600
+[sparkfun]: http://www.sparkfun.com/products/10438
+[proto-pic]: http://proto-pic.co.uk/thermal-printer/
