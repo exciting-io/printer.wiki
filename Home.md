@@ -1,1 +1,1 @@
-Welcome to the printer wiki!
+Learn how to [make a printer](Making your own printer), or more about the [printer API](API).
