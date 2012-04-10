@@ -114,7 +114,7 @@ Because the printer draws quite a bit of current when actually printing, we're g
 
 [[images/15_power.JPG]]
 
-Next we can start adding the wires that will connect our circuit to the Arduino. Firstly, the wire for the button, which should be connected to the  pin opposite the resistor across the button.
+Next we can start adding the wires that will connect our circuit to the Arduino. Firstly, the wire for the button should be connected to the pin on the opposite side of the button from the resistor.
 
 [[images/16_button_wire.JPG]]
 
