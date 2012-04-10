@@ -80,7 +80,7 @@ We'll deal with the third pin of the button when it's time to wire up the board 
 
 Now, lets get the LEDs ready. I've used three LEDs for each of the available signals that the Arduino is going to provide (ready, downloading, and error). You can, of course, use whatever colours you like. Technically you only need the ready LED (green in this guide), so you can tell when a printout is pending.
 
-We're going to connect the LED cathode (-) to the side of the breadboard that's closest to use, so the anode (+, the longer leg) is closer to the voltage and ground rails we'll be using.
+We're going to connect the LED cathode (-, the shorter leg, and normally the side of the LED with a flattened edge) to the side of the breadboard that's closest to use, so the anode (+, the longer leg) is closer to the voltage and ground rails we'll be using.
 
 [[images/8_led_anode.JPG]]
 
