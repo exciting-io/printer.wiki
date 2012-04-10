@@ -93,7 +93,7 @@ Next we need to connect the LED cathodes to the ground rail via another 10k resi
 [[images/10_leds_to_ground.JPG]]
 [[images/11_leds_to_ground.JPG]]
 
-With the button and LED in place, we can move on the connection for the printer itself. The data cable requires three pins (transmit, receive and ground), while the power cable only requires two.
+With the button and LED in place, we can move onto the connection for the printer itself. The data cable requires three pins (transmit, receive and ground), while the power cable only requires two.
 
 [[images/12_printer_headers.JPG]]
 
