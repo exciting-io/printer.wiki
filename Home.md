@@ -3,10 +3,13 @@ Welcome to the [Printer](https://github.com/freerange/printer) wiki!
 This project is a toolkit for exploring the possibilities of connecting small physical printers to internet services. It makes it easy to send small, designed pieces of content to connected devices anywhere in the world.
 
 ### Learn how to [make a printer](wiki/Making-your-own-printer)
+Printers can be made easily from Arduinos and commonly-available small thermal printers, with a handful of basic components.
 
 ### More about the [printer API](wiki/API)
+If you're interested in making your own content for printing (and you *should* be, that's the whole point!) then ready more about the API here.
 
 ### More about the [distributed, federated architecture](wiki/Architecture)
+One of the distinguishing features of this project is that it doesn't require a single, central server or content generator.
 
 [[images/35_message_arrives.JPG]]
 
