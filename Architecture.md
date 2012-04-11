@@ -18,9 +18,13 @@ In its simplest form, there is a single printer, connected to a single backend s
 
 [[images/architecture/simple_architecture.png]]
 
-The printer polls the backend server at regular intervals, checking for content to be printed. If there is none, the backend simply sends an empty response (`Content-length: 0`), which the printer will then ignore. The URL that the printer polls if composed of the base URL of the backend server (`http://backend`) and the printer's unique ID (`abc123` in this case) -- `http://backend/printer/abc123`
+The printer polls the backend server at regular intervals, checking for content to be printed. If there is none, the backend simply sends an empty response (`Content-length: 0`), which the printer will then ignore. The URL that the printer polls if composed of the base URL of the backend server (`http://backend1`) and the printer's unique ID (`abc123` in this case) -- `http://backend1/printer/abc123`
 
-At any point, a content service can post to the printer's _print URL_, which is also composed of the backend server's URL and the printer's ID -- `http://backend/print/abc123`. This request also contains a `url` parameter, which points at the content which should ultimately be printed. Normally, this URL will be served by the content service itself, although that's not strictly necessary; what's important is that the URL is accessible to the backend server.
+At any point, a content service can post to the printer's _print URL_, which is also composed of the backend server's URL and the printer's ID -- `http://backend1/print/abc123`.
+
+When a content service sends a request also contains a `url` parameter, which points at the content which should ultimately be printed. In this case, the full `url` parameter is `http://content/789xyz`. This URL should contain as much information as the content service requires to properly determine the content for that printer. For example, it could also contain the printer ID, or a user ID, or any other parameters that might be necessary.
+
+(Normally, this URL will be served by the content service itself, although that's not strictly necessary; what's important is that the URL is accessible to the backend server.)
 
 The backend server then asynchronously makes a request for that URL, and once it receives a response, the backend is responsible for rasterising it.
 
