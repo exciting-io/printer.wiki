@@ -18,7 +18,7 @@ In its simplest form, there is a single printer, connected to a single backend s
 
 [[images/architecture/simple_architecture.png]]
 
-The printer polls the backend server at regular intervals, checking for content to be printed. If there is none, the backend simply sends an empty response (`Content-length: 0`), which the printer will then ignore. The URL that the printer polls if composed of the base URL of the backend server (`http://backend1`) and the printer's unique ID (`abc123` in this case) -- `http://backend1/printer/abc123`
+The printer polls the backend server at regular intervals, checking for content to be printed. If there is none, the backend simply sends an empty response (`Content-length: 0`), which the printer will then ignore. The URL that the printer polls is composed of the base URL of the backend server (`http://backend1`) and the printer's unique ID (`abc123` in this case) -- `http://backend1/printer/abc123`
 
 At any point, a content service can post to the printer's _print URL_, which is also composed of the backend server's URL and the printer's ID -- `http://backend1/print/abc123`.
 
