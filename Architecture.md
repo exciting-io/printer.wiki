@@ -34,18 +34,31 @@ When this process is completed, the next time the printer polls the backend serv
 More than one printer
 ---------------------
 
-Because the printers have unique IDs, more than one printer can be maintained by a single backend server.
+Because the printers have unique IDs, more than one printer can be maintained by a single backend server. As long as the content service knows the unique printer URLs for each printer, it can reliably send specific content to each printer individually.
 
 [[images/architecture/two_printers.png]]
+
+In this example, the content service sends the content at `http://content-a/789xyz` to printer `abc123`, and then sends the content at `http://content-a/715jkl` to printer `bcd234`. The backend server is responsible for offering the correct content up to each printer, based on the URL that they are polling.
 
 
 Multiple content services
 -------------------------
 
+Naturally, many completely unrelated content services can send data to a single printer.
+
 [[images/architecture/two_content_services.png]]
+
+In this example, there are two content services, at `http://content-a` and `http://content-b` respectively. If they both know the URL of the same printer (`http://backend1/print/abc123`), then they can both send content to it.
+
+The backend server doesn't really care that the two content requests are coming from different services; because the `url` parameter sent also includes the host, those URLs could be served from any host, on any network that is accessible to the backend server.
 
 Multiple backend servers
 ------------------------
 
+To really demonstrate the distributed, federated nature of this architecture, consider the example below, where there are multiple printers *and* multiple backend servers.
+
+The content service has been informed about two printers: `http://backend1/print/abc123` and `http://backend2/print/def456`.
+
 [[images/architecture/two_backend_servers.png]]
 
+In a similar way to the service-agnostic backend server described above, the content service is also _backend_-agnostic. Each printer URL includes a fully-qualified, and when the content service is sending its `POST` request, it does not have to care which application is ultimately servicing requests to that printer URL.
