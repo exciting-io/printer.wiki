@@ -183,7 +183,7 @@ Testing a printout
 
 Hopefully your printer is now happily connected to the backend server. Let's get printing things!
 
-The first thing to do is determine your printer URL. Visit the backend server at [http://printer.gofreerange.com/printers](http://printer.gofreerange.com/printers) and you should see the information about your printer.
+The first thing to do is determine your printer URL. Visit the backend server at [http://printer.gofreerange.com/my-printer](http://printer.gofreerange.com/my-printer) and you should see the information about your printer.
 
 [[images/30_printer_url.png]]
 
