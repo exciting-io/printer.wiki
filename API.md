@@ -18,6 +18,20 @@ However you send the request, you’ll be redirected to a page where, in a few s
 
 If you make the request programmatically, you’ll probably be returned a JSON object which contains the URL for the preview.
 
+### Example
+
+    # Generate a simple html page
+    $ cat > /tmp/printer-test.html
+    <html><head></head><body><h1>Printer test page</h1></body>
+    <ctrl-d to escape>
+
+    # Send the content of the html to the printer preview
+    $ curl http://printer.gofreerange.com/preview --data-urlencode content@/tmp/printer-test.html
+    # or
+    $ curl http://printer.gofreerange.com/preview -F"content=</tmp/printer-test.html"
+
+    # Finally, visit the URL returned in the JSON response, e.g.
+    $ open http://printer.gofreerange.com/preview/pending/<id-here>
 
 Printing
 --------
