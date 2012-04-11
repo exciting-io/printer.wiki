@@ -1,6 +1,6 @@
 Welcome to the [Printer](https://github.com/freerange/printer) wiki!
 
-This project is a toolkit for exploring the possibilities of connecting small physical printers to internet services. It makes it easy to send small, designed pieces of content to connected devices anywhere in the world.
+This project is a **toolkit for exploring the possibilities of connecting small physical printers to internet services**. It makes it easy to send small, designed pieces of content to connected devices anywhere in the world. Read more on the [project page](http://gofreerange.com/printer) or the [introductory blog post](http://gofreerange.com/hello-printer).
 
 ### Contribute!
 We're really interested in making this more reliable and incorporating whatever improvements and ideas you might have. Submit a pull request, [file an issue](https://github.com/freerange/printer/issues) or just [get in touch](mailto:printer@gofreerange.com)!
