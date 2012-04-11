@@ -8,8 +8,11 @@ We're really interested in making this more reliable and incorporating whatever 
 ### Learn how to [make a printer](wiki/Making-your-own-printer)
 Printers can be made easily from Arduinos and commonly-available small thermal printers, with a handful of basic components.
 
+### Building [content services](wiki/Building-content-services)
+If you're interested in making your own content for printing (and you *should* be, that's the whole point!), then this is the place to start.
+
 ### More about the [printer API](wiki/API)
-If you're interested in making your own content for printing (and you *should* be, that's the whole point!) then ready more about the API here.
+Learn more about the backend server API.
 
 ### More about the [distributed, federated architecture](wiki/Architecture)
 One of the distinguishing features of this project is that it doesn't require a single, central server or content generator.
