@@ -29,8 +29,9 @@ If you make the request programmatically, you’ll probably be returned a JSON o
     $ curl http://printer.gofreerange.com/preview --data-urlencode content@/tmp/printer-test.html
     # or
     $ curl http://printer.gofreerange.com/preview -F"content=</tmp/printer-test.html"
+    {"location":"http://printer.gofreerange.com/preview/pending/<id-here>"}
 
-    # Finally, visit the URL returned in the JSON response, e.g.
+    # Finally, visit the location returned in the JSON response above, e.g.
     $ open http://printer.gofreerange.com/preview/pending/<id-here>
 
 Printing
