@@ -10,8 +10,6 @@ To preview, you make a simple request:
 
 You can also `POST` with the `url` parameter.
 
-If you omit the `url` parameter, the server will use the `HTTP_REFERER` from the request. This can sometimes be convenient — for example, you could add a link to `http://printer.gofreerange.com/preview` from the page that you wish to print, as long as that page is publicly accessible.
-
 You can also `POST` with HTML in the `content` parameter; this is particularly useful if you can’t make your content available at a publicly-accessible URL.
 
 However you send the request, you’ll be redirected to a page where, in a few seconds, you’ll see an image that approximates what will be sent to the printer (although there is still some further processing to make it monochrome, for example).
@@ -43,7 +41,7 @@ To print a page, you need to make a very similar request:
 
 The server will process the page at that URL, and in a short while (normally less than a minute) it will be available for the printer with that `ID` to download.
 
-The `HTTP_REFERER` trick above also works here, as does sending a `POST` request, and using the `content` parameter.
+You can also send a `POST` request using either the `url` or `content` parameters, as above.
 
 
 FYI: The render process
