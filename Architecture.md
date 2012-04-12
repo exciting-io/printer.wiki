@@ -61,4 +61,4 @@ The content service has been informed about two printers: `http://backend1/print
 
 [[images/architecture/two_backend_servers.png]]
 
-In a similar way to the service-agnostic backend server described above, the content service is also _backend_-agnostic. Each printer URL includes a fully-qualified, and when the content service is sending its `POST` request, it does not have to care which application is ultimately servicing requests to that printer URL.
+In a similar way to the service-agnostic backend server described above, the content service is also _backend_-agnostic. Each printer URL includes a fully-qualified host, and when the content service is sending its `POST` request, it does not have to care which backend server is ultimately servicing requests to that printer URL.
