@@ -60,7 +60,7 @@ There are a few key features:
 
 ### print.css and page width
 
-Little receipt printers have a very small page width -- normally 384 pixels. The backend server tries as hard as it can to constraint the width of the content for printing to fit in this space, but at the moment it's still possible for a page to accidentally grow to a greater width, which will cause printing to fail.
+Little receipt printers have a very small page width -- normally 384 pixels. The backend server tries as hard as it can to constrain the width of the content for printing to fit in this space, but at the moment it's still possible for a page to accidentally grow to a greater width, which will cause printing to fail.
 
 The [print.css][] stylesheet provides a few small styles to help constrain your content to 384px. All you need to do is wrap your content in an element with the `content` class, and this will be set to the correct width.
 
