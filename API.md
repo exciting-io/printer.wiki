@@ -8,9 +8,11 @@ To preview, you make a simple request:
 
     GET http://printer.gofreerange.com/preview?url=<url>
 
-You can also `POST` with the `url` parameter.
+A `url` parameter can be sent as either a `GET` or a `POST` request.
 
 You can also `POST` with HTML in the `content` parameter; this is particularly useful if you can’t make your content available at a publicly-accessible URL.
+
+The preview action also accepts a `width` parameter, which defaults to "384". You can use this if the printer you are targeting has a different usable width.
 
 However you send the request, you’ll be redirected to a page where, in a few seconds, you’ll see an image that approximates what will be sent to the printer (although there is still some further processing to make it monochrome, for example).
 
