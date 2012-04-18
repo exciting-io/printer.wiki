@@ -20,7 +20,7 @@ Here's what you need:
 * A bunch of breadboard and jumper wires -- I've used jumper wires to keep the breadboard tidy, but you can use normal breadboard wires for everything if you like
 * One three-pin header, and one two-pin header -- I've used angled ones, but you don't need to, and you can also substitute normal breadboard wires too
 * Power adaptor socket -- we need to supply power directly to the board
-* 5V power adaptor (not pictured)
+* 5V power adaptor (not pictured; also, the more current it can supply the better. I've been using 1.5-2.5amp power supplies)
 
 [[/images/1_components.JPG]]
 
