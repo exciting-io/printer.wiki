@@ -72,7 +72,7 @@ We need to deal with three of the four pins on the button. Firstly, we're going 
 
 As I mentioned above, I've used jumper wires to keep this (relatively) neat, but you can make the connection directly with a breadboard wire should you wish.
 
-Next, we wire up the other button pin on our side to the ground rail of the breadboard, via one of the 10k resistors.
+Next, we wire up the other button pin on our side to the ground rail of the breadboard, via one of the 560 ohm resistors.
 
 [[images/7_button_to_ground.JPG]]
 
@@ -88,7 +88,7 @@ You can connect all three LEDs in this way. I've spaced the LEDs out slightly he
 
 [[images/9_leds.JPG]]
 
-Next we need to connect the LED cathodes to the ground rail via another 10k resistor. Rather than connecting each LED individually, we can connect all of the cathodes together to a single resistor, and connect that to ground.
+Next we need to connect the LED cathodes to the ground rail via another 560 ohm resistor. Rather than connecting each LED individually, we can connect all of the cathodes together to a single resistor, and connect that to ground.
 
 [[images/10_leds_to_ground.JPG]]
 [[images/11_leds_to_ground.JPG]]
