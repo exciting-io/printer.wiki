@@ -81,5 +81,5 @@ The building instructions requires a handful of LEDs, resistors and wires. If yo
 
 
 
-[Print Processor](https://github.com/freerange/printer/blob/master/lib/print_processor/a2_raw.rb)
-[Sketch](https://github.com/freerange/printer/blob/master/printer.ino)
+[Print Processor]: https://github.com/freerange/printer/blob/master/lib/print_processor/a2_raw.rb
+[Sketch]: https://github.com/freerange/printer/blob/master/printer.ino
