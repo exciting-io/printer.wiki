@@ -1,0 +1,85 @@
+Thermal Printer
+---------------
+
+If you want to do as little software development, you'll want the "A2" thermal printer that has appeared in a bunch of electronics shops lately:
+
+* [Sparkfun](http://www.sparkfun.com/products/10438)
+* [Adafruit](https://www.adafruit.com/products/597) (Adafruit also sell [a starter pack](https://www.adafruit.com/products/600) which includes a US power supply and some paper)
+* [Proto-PIC](http://proto-pic.co.uk/thermal-printer/)
+* [Cool Components](http://www.coolcomponents.co.uk/catalog/thermal-printer-p-695.html)
+
+You should expect to pay around $50 or £35 for this printer. You can also buy the [Adafruit IoT printer kit](
+
+If you already have a thermal printer of a different kind, and are happy write a [Print Processor] class for the server (be sure to submit a pull request!), you can just use that.
+
+Arduino
+-------
+
+I have run [the sketch][Sketch] against an Arduino Uno + Ethernet Shield, and an Arduino Ethernet.
+
+### Arduino Uno + Ethernet Shield
+
+* Sparkfun [Arduino](http://www.sparkfun.com/products/11021) + [Shield](http://www.sparkfun.com/products/9026)
+* Adafruit [Arduino](http://www.adafruit.com/products/50) + [Shield](https://www.adafruit.com/products/201)
+* Cool Components [Arduino](http://www.coolcomponents.co.uk/catalog/arduino-revision-p-583.html) + [Shield](http://www.coolcomponents.co.uk/catalog/ethernet-shield-without-p-577.html)
+* Oomlout [Arduino](http://www.oomlout.co.uk/arduino-usb-uno-p-252.html) + [Shield](http://www.oomlout.co.uk/ethernet-shield-for-arduino-p-188.html)
+* Proto-PIC [Arduino](http://proto-pic.co.uk/arduino-uno/) + [Shield](http://proto-pic.co.uk/arduino-ethernet-shield-rev3-without-poe-module/)
+* RS Components [Arduino](http://uk.rs-online.com/web/p/microcontroller-processor/7154081/) + [Shield](http://uk.rs-online.com/web/p/microcontroller-processor/7485293/)
+
+This costs around $30 or £20 for the most recent Uno, and $45 or £35 for the ethernet shield. For both, thats $75 or £55 in total.
+
+Make sure you get an Ethernet shield that has an SD card slot, as we'll need to use that as temporary storage. RS Components seem to have the best prices at the moment - £17 for the Arduino, and £25 for the shield.
+
+### Arduino Ethernet
+
+Arduino also make a combined Ardunio + Ethernet + SD card board, which is more compact than the Arduino + Shield open, and also slightly cheaper.
+
+* [Adafruit](http://www.adafruit.com/products/418)
+* [Cool Components](http://www.oomlout.co.uk/arduino-ethernet-board-p-259.html)
+* [Proto-PIC](http://proto-pic.co.uk/arduino-ethernet-without-poe/)
+* [RS Electronics](http://uk.rs-online.com/web/p/microcontroller-processor/7485313/)
+
+This board should cost around $65 or £42 (though RS seem to have it for £32 at the moment).
+
+
+### Other boards
+
+There's no reason why you can't use a different controller board, such as the [Nanode](http://nanode.eu), a [Raspberry Pi](http://www.raspberrypi.org/), or whatever else you have to hand, as long as you're able to write some software that downloads a file from a server via HTTP, and then spits it out to your printer.
+
+------
+
+### Main component cost
+
+So for the printer and the Arduino, you're looking at a base cost of around $115 or £70. Buying in bulk can reduce this slightly, but not by very much.
+
+------
+
+Peripheral components
+------------------
+
+### Power supply
+
+You can power an Arduino via USB, but that won't provide enough current for the printer when it's actually printing, so you will need an external power adapter. I've had success using 5v and 9v AD adapters that output 1500mA to 2500mA.
+
+If you bought the Adafruit printer starter or IoT printer kits, you'll already have a suitable power supply, but if you need to get one, here are a few options:
+
+* Amazon [5V 2A PSU](http://www.amazon.co.uk/Sunny-replacement-power-supply-adaptor/dp/B004MZMWL4/ref=sr_1_1?ie=UTF8&qid=1334832058&sr=8-1)
+* RS Components [5V 2A](http://uk.rs-online.com/web/p/products/7210910/)
+
+You shouldn't expect to pay more than $10 or £10 for this.
+
+### LED, resistors
+
+The building instructions requires a handful of LEDs, resistors and wires. If you've done some tinkering with Arduinos before, chances are that you already have these lying around, but if not you can pick them up very cheaply at almost every electronic store. Unfortunately you can't really buy just 3 LEDs or 1 button, so 
+
+* Adafruit [LEDS](https://www.adafruit.com/products/298), [Resistors](), [Wires](), [Buttons](https://www.adafruit.com/products/367)
+* Sparkfun [LEDS](), [Resistors](), [Wires]()
+* RS Components [LEDS](), [Resistors](), [Wires]()
+* Oomlout  [LEDS](), [Resistors](), [Wires]()
+* Cool Components [LEDS](), [Resistors](), [Wires]()
+* Proto-PIC [LEDS](), [Resistors](), [Wires]()
+
+
+
+[Print Processor](https://github.com/freerange/printer/blob/master/lib/print_processor/a2_raw.rb)
+[Sketch](https://github.com/freerange/printer/blob/master/printer.ino)
