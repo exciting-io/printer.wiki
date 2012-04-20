@@ -4,7 +4,9 @@ There are plenty of ways of putting one together with various different Arduinos
 
 -----
 
-_ERRATUM_: It's probably not the best idea to connect all of the LEDs to a single resistor, as this splits the current going through them when more than one is lit. Instead, connect the cathode (short leg, leg closest to the flat edge) to ground via its own resistor.
+_ERRATUM 1_: It's probably not the best idea to connect all of the LEDs to a single resistor, as this splits the current going through them when more than one is lit. Instead, connect the cathode (short leg, leg closest to the flat edge) to ground via its own resistor.
+
+_ERRATUM 2_: I knew that the 5V pin on the Arduino couldn't support the current that the printer needed, but the Vin pin does, so we don't need a separate power socket.
 
 -----
 
@@ -26,7 +28,7 @@ We've prepared [a reasonably detailed list of components](Component-list), but g
 * A push-button switch
 * A bunch of breadboard and jumper wires -- I've used jumper wires to keep the breadboard tidy, but you can use normal breadboard wires for everything if you like
 * One three-pin header, and one two-pin header -- I've used angled ones, but you don't need to, and you can also substitute normal breadboard wires too
-* Power adaptor socket -- we need to supply power directly to the board
+* <strike>Power adaptor socket -- we need to supply power directly to the board</strike> (See ERRATUM 2 above). I've since learned that you can get as much current as you need from the Arduino power socket using the Vin pin, so this is no longer required.
 * 5V power adaptor (not pictured; also, the more current it can supply the better. I've been using 1.5-2.5amp power supplies)
 
 [[/images/1_components.JPG]]
@@ -95,7 +97,7 @@ You can connect all three LEDs in this way. I've spaced the LEDs out slightly he
 
 [[images/9_leds.JPG]]
 
-Next we need to connect the LED cathodes to the ground rail via another 560 ohm resistor. Rather than connecting each LED individually, we can connect all of the cathodes together to a single resistor, and connect that to ground.
+Next we need to connect the LED cathodes to the ground rail via another 560 ohm resistor. <strike>Rather than connecting each LED individually, we can connect all of the cathodes together to a single resistor, and connect that to ground.</strike> (See ERRATUM 1 at the top). While connecting all the cathodes via a single resistor works, you will get better luminance for each LED if you use one resistor for each LED. I'll update the pictures soon.
 
 [[images/10_leds_to_ground.JPG]]
 [[images/11_leds_to_ground.JPG]]
@@ -133,7 +135,7 @@ Finally, the printer data connection needs two wires. The printer cable uses gre
 
 [[images/18_printer_wires.JPG]]
 
-Finally we add two wires to the power rail, for bringing power from the breadboard to the Arduino.
+Finally we add two wires to the power rail, for bringing power from <strike>the breadboard to the Arduino</strike> the Arduino to the breadboard (see ERRATUM 2 at the top).
 
 [[images/19_board_power_wires.JPG]]
 
