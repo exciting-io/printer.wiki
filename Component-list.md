@@ -5,7 +5,7 @@ If you know of a different supplier for anything, please do add them to this wik
 Thermal Printer ($50/£35)
 ---------------
 
-If you want to do as little software development, you'll want the "A2" thermal printer that has appeared in a bunch of electronics shops lately:
+If you want to do as little software development as possible, you'll want the "A2" thermal printer that has appeared in a bunch of electronics shops lately:
 
 * [Sparkfun](http://www.sparkfun.com/products/10438)
 * [Adafruit](https://www.adafruit.com/products/597) (Adafruit also sell [a starter pack](https://www.adafruit.com/products/600) which includes a US power supply and some paper)
