@@ -1,3 +1,7 @@
+This page should make it easier for you to get all the parts you need to easily make a compatible printer. Note that there are many different ways to do this -- what is presented below is only one way.
+
+If you know of a different supplier for anything, please do add them to this wiki page!
+
 Thermal Printer
 ---------------
 
@@ -46,14 +50,6 @@ This board should cost around $65 or £42 (though RS seem to have it for £32 at
 
 There's no reason why you can't use a different controller board, such as the [Nanode](http://nanode.eu), a [Raspberry Pi](http://www.raspberrypi.org/), or whatever else you have to hand, as long as you're able to write some software that downloads a file from a server via HTTP, and then spits it out to your printer.
 
-------
-
-### Main component cost
-
-So for the printer and the Arduino, you're looking at a base cost of around $115 or £70. Buying in bulk can reduce this slightly, but not by very much.
-
-------
-
 Peripheral components
 ------------------
 
@@ -68,16 +64,30 @@ If you bought the Adafruit printer starter or IoT printer kits, you'll already h
 
 You shouldn't expect to pay more than $10 or £10 for this.
 
-### LED, resistors
+### The rest: LEDs, resistors, buttons
 
-The building instructions requires a handful of LEDs, resistors and wires. If you've done some tinkering with Arduinos before, chances are that you already have these lying around, but if not you can pick them up very cheaply at almost every electronic store. Unfortunately you can't really buy just 3 LEDs or 1 button, so 
+We are investigating the possibilities of making an Arduino shield that will replace all of this, but in the meantime (or if you want to do it yourself), here's the other electronic miscellanea you'll need.
 
-* Adafruit [LEDS](https://www.adafruit.com/products/298), [Resistors](), [Wires](), [Buttons](https://www.adafruit.com/products/367)
-* Sparkfun [LEDS](), [Resistors](), [Wires]()
-* RS Components [LEDS](), [Resistors](), [Wires]()
-* Oomlout  [LEDS](), [Resistors](), [Wires]()
-* Cool Components [LEDS](), [Resistors](), [Wires]()
-* Proto-PIC [LEDS](), [Resistors](), [Wires]()
+The building instructions requires a handful of LEDs, resistors and wires. If you've done some tinkering with Arduinos before, chances are that you already have these lying around, but if not you can pick them up very cheaply at almost every electronic store. Unfortunately you can't really buy just 3 LEDs or 1 button, so you may end up with a bunch of spares, unfortunately.
+
+You'll need:
+
+* 1 x Green LED
+* 1 x Amber LED
+* 1 x Red LED
+* 4 x 560ohm resistors (or thereabouts; it depends on the tolerance of your LEDs)
+* 1 x push-button switch
+* A breadboard
+* Enough wires to hook it all up on the breadboard
+
+Note that not every product is available from every supplier; below are really just pointers.
+
+* Adafruit [LEDS](https://www.adafruit.com/products/298), [Wires](https://www.adafruit.com/products/153), [Buttons](https://www.adafruit.com/products/367), [Breadboard](https://www.adafruit.com/products/64)
+* Sparkfun [LEDS](http://www.sparkfun.com/products/9592), [Resistors](http://www.sparkfun.com/products/8980), [Wires](http://www.sparkfun.com/products/11026), [Buttons](http://www.sparkfun.com/products/97), [Breadboard](http://www.sparkfun.com/products/7916)
+* RS Components [LEDS](http://uk.rs-online.com/web/p/products/228-6004/), [Resistors](http://uk.rs-online.com/web/p/products/707-7644/), [Wires](http://uk.rs-online.com/web/p/prototype-development-boards/2508570923/), [Breadboard](http://uk.rs-online.com/web/p/miscellaneous/2508322055/)
+* Oomlout  [LEDS and resistors](http://www.oomlout.co.uk/5mm-super-bright-leds-red-x10-green-x10-blue-x10-white-x10-p-220.html), [Wires](http://www.oomlout.co.uk/breadboard-jumper-wires-70-pieces-p-181.html), [Buttons](http://www.oomlout.co.uk/pushbuttons-x5-p-196.html), [Breadboard](http://www.oomlout.co.uk/breadboard-400-point-p-180.html)
+* Cool Components [LEDS](http://www.coolcomponents.co.uk/catalog/green-p-214.html), [Resistors](http://www.coolcomponents.co.uk/catalog/resistor-total-p-612.html), [Wires](http://www.coolcomponents.co.uk/catalog/jumper-wires-male-male-p-175.html), [Buttons](http://www.coolcomponents.co.uk/catalog/switch-mini-tactile-p-202.html), [Breadboard](http://www.coolcomponents.co.uk/catalog/breadboard-deluxe-p-720.html)
+* Proto-PIC [LEDS](http://proto-pic.co.uk/5mm-green-led-diffused/), [Resistors](http://proto-pic.co.uk/560-ohm-1-4-watt-pth/), [Wires](http://proto-pic.co.uk/jumper-wires-standard-7-m-m-pack-of-30/), [Buttons](http://proto-pic.co.uk/mini-push-button-switch/), [Breadboard](http://proto-pic.co.uk/half-size-breadboard/)
 
 
 
