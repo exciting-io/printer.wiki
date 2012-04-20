@@ -7,7 +7,7 @@ There are plenty of ways of putting one together with various different Arduinos
 Components
 ---------
 
-We've prepared [a reasonably detailed list of components](wiki/Component-list), but generally here's what you need:
+We've prepared [a reasonably detailed list of components](Component-list), but generally here's what you need:
 
 * Printer (including paper and connecting wires) (available from [adafruit][], [sparkfun][], [proto-pic][], [cool components][]...)
 * Arduino Uno R3
