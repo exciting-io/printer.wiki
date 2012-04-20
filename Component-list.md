@@ -1,4 +1,4 @@
-This page should make it easier for you to get all the parts you need to easily make a compatible printer. Note that there are many different ways to do this -- what is presented below is only one way.
+This page should make it easier for you to get all the parts you need to [easily make a compatible printer](Making-your-own-printer). Note that there are many different ways to do this -- what is presented below is only one way.
 
 If you know of a different supplier for anything, please do add them to this wiki page!
 
