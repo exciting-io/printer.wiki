@@ -21,7 +21,7 @@ If you already have a thermal printer of a different kind, and are happy write a
 Arduino ($65/£33)
 -------
 
-I have run [the sketch][Sketch] against an Arduino Uno + Ethernet Shield, and an Arduino Ethernet. While the Arduino + Shield is more flexible, the single Arduino Ethernet is cheaper.
+I have run [the sketch][Sketch] against an Arduino Uno + Ethernet Shield, and an Arduino Ethernet board. While the Arduino + Shield is more flexible, the single Arduino Ethernet is cheaper.
 
 ### Arduino Uno + Ethernet Shield ($75/£55)
 
@@ -36,7 +36,7 @@ This costs around $30 or £20 for the most recent Uno, and $45 or £35 for the e
 
 Make sure you get an Ethernet shield that has an SD card slot, as we'll need to use that as temporary storage. RS Components seem to have the best prices at the moment - £17 for the Arduino, and £25 for the shield.
 
-### Arduino Ethernet ($65/£33-£42)
+### or... Arduino Ethernet ($65/£33-£42)
 
 Arduino also make a combined Ardunio + Ethernet + SD card board, which is more compact than the Arduino + Shield open, and also slightly cheaper.
 
