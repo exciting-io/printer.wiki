@@ -24,7 +24,7 @@ We've prepared [a reasonably detailed list of components](Component-list), but g
 * A small breadboard
 * MicroSD card (FAT formatted; any size will do)
 * Three LEDS
-* Two 560 ohm resistors (green-blue-brown-gold)
+* Four 560 ohm resistors (green-blue-brown-gold)
 * A push-button switch
 * A bunch of breadboard and jumper wires -- I've used jumper wires to keep the breadboard tidy, but you can use normal breadboard wires for everything if you like
 * One three-pin header, and one two-pin header -- I've used angled ones, but you don't need to, and you can also substitute normal breadboard wires too
