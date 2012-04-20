@@ -6,7 +6,7 @@ This project is a **toolkit for exploring the possibilities of connecting small 
 We're really interested in making this more reliable and incorporating whatever improvements and ideas you might have. Submit a pull request, [file an issue](https://github.com/freerange/printer/issues) or just [get in touch](mailto:printer@gofreerange.com)!
 
 ### Learn how to [make a printer](wiki/Making-your-own-printer)
-Printers can be made easily from Arduinos and commonly-available small thermal printers, with a handful of basic components.
+Printers can be made easily from Arduinos and commonly-available small thermal printers, with a [handful of basic components](wiki/Component-list).
 
 ### Building [content services](wiki/Building-content-services)
 If you're interested in making your own content for printing (and you *should* be, that's the whole point!), then this is the place to start.
