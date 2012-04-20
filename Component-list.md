@@ -8,9 +8,9 @@ If you want to do as little software development, you'll want the "A2" thermal p
 * [Proto-PIC](http://proto-pic.co.uk/thermal-printer/)
 * [Cool Components](http://www.coolcomponents.co.uk/catalog/thermal-printer-p-695.html)
 
-You should expect to pay around $50 or £35 for this printer. You can also buy the [Adafruit IoT printer kit](
+You should expect to pay around $50 or £35 for this printer. You can also buy the [Adafruit IoT printer kit](https://www.adafruit.com/products/717) and adapt [the Arduino sketch][Sketch] to run quite happily on it.
 
-If you already have a thermal printer of a different kind, and are happy write a [Print Processor] class for the server (be sure to submit a pull request!), you can just use that.
+If you already have a thermal printer of a different kind, and are happy write a [Print Processor][] class for the server (be sure to submit a pull request!), you can just use that.
 
 Arduino
 -------
