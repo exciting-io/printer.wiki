@@ -77,7 +77,7 @@ You'll need:
 * 1 x Green LED
 * 1 x Amber LED
 * 1 x Red LED
-* 4 x 560ohm resistors (or thereabouts; it depends on the tolerance of your LEDs)
+* 4 x 560ohm resistors (or thereabouts; it depends on the current rating of your LEDs)
 * 1 x push-button switch
 * A breadboard
 * Enough wires to hook it all up on the breadboard
