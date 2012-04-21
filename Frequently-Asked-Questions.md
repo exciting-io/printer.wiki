@@ -10,7 +10,7 @@ Feel free to ask other questions by emailing [printer@gofreerange.com](mailto:pr
 
 At the moment, the only `PrintProcessor` implementations are for the `A2` printer that is commonly available. However, it should be simple to write others, and if you do, please submit a pull request!
 
-### Q: Do I have to use an Arduino? Can't I use a [nanode|Raspberry Pi|Portable router running OpenWRT|something else]?
+### Q: Do I have to use an Arduino? Can't I use a [_nanode | Raspberry Pi | Portable router running OpenWRT | something else_]?
 
 **A:** You can use anything you want to talk to the backend server, as long as you're happy to write the software to do so. You can use the [Arduino sketch] as a guide to how your device should operate, but the gist of it is:
 
@@ -27,4 +27,8 @@ As long as you can get that to work, the hardware that it is running on is unimp
 Regardless, to control the darkness of the printing, for the moment you need to modify the `type` which your printer reports as in the [Arduino sketch](https://github.com/freerange/printer/blob/master/printer.ino#L13) to include a heat time parameter.
 
 * For version 4.0, a heat time of 240 seems to work well -- set the type to `A2-raw.240`
-* For version 2.2, a heat time of 150 is find -- set the type to `A2-raw.150` 
+* For version 2.2, a heat time of 150 is find -- set the type to `A2-raw.150`
+
+### Q: I have a question that you haven't answered.
+
+**A:** Feel free to ask other questions by emailing [printer@gofreerange.com](mailto:printer@gofreerange.com), or [filing an issue here](/freerange/printer/issues). If it's something that other people might find useful, we'll update the wiki accordingly.
