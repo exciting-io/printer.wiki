@@ -28,7 +28,7 @@ You can probably substitute a bunch of this stuff if you don't have quite the ri
 Get the Arduino ready
 ---------
 
-First, make sure your MicroSD card is FAT formatted and has at least 150k of spare space on it. I only had a 1GB one lying around, but really the best thing would be to find a small capacity one and wipe it clean.
+First, make sure your MicroSD card is FAT formatted and has at least 150k of spare space on it. I'm showing a 2GB card here but really the best thing would be to find a small capacity one and wipe it clean.
 
 [[/images/2_sdcard.jpg]]
 
