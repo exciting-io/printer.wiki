@@ -69,7 +69,7 @@ We need to deal with three of the four pins on the button. Firstly, we're going 
 
 [[/images/6_button_to_positive.jpg]]
 
-As I mentioned above, I've used jumper wires to keep this (relatively) neat, but you can make the connection directly with a breadboard wire should you wish.
+As I mentioned above, I've used a jumper wire to keep this (relatively) neat, but you can make the connection directly with a breadboard wire should you wish.
 
 Next, we wire up the other button pin on our side to the ground rail of the breadboard, via one of the 560 ohm resistors.
 
@@ -97,13 +97,13 @@ In order to make some of the wiring simpler we're going to use both sets of grou
 
 With the button and LED in place, we can move onto the connection for the printer itself. The data cable requires three pins (transmit, receive and ground), while the power cable only requires two.
 
-[[/images/12_printer_headers.jpg]]
-
 I've used angled headers, but you can use straight headers, or just use breadboard wires directly if you like.
 
-[[/images/13_printer_header_wiring.jpg]]
+[[/images/12_printer_headers.jpg]]
 
 We need to wire the ground pin from the data header to our ground rail, and the positive and ground pins for the power header to the corresponding rails.
+
+[[/images/13_printer_header_wiring.jpg]]
 
 All the major components are in place, and your board should look a bit like this now.
 
@@ -169,7 +169,7 @@ And then connect the cables to the headers (or wires) on the board. Make sure to
 
 [[/images/28_printer_cables_in_board.jpg]]
 
-Finally, plug in an ethernet cable which is connected to your network, and plug in the power, and after a few seconds while everything initialises, you should be ready to go!
+Finally, plug in an ethernet cable which is connected to your network, plug in the power, and after a few seconds while everything initialises, you should be ready to go!
 
 [[/images/29_powered_on_and_ready.jpg]]
 
