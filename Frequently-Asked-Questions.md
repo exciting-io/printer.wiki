@@ -1,4 +1,4 @@
-Feel free to ask other questions by emailing [printer@gofreerange.com](mailto:printer@gofreerange.com), or [filing an issue here](/freerange/printer/issues).
+Feel free to ask other questions by posting to [the Google Group](http://groups.google.com/group/gfr-printer), or [filing an issue here](/freerange/printer/issues).
 
 ### Q: Why would I want to print something rather than view it on my smartphone?
 
@@ -31,4 +31,4 @@ Regardless, to control the darkness of the printing, for the moment you need to 
 
 ### Q: I have a question that you haven't answered.
 
-**A:** Feel free to ask other questions by emailing [printer@gofreerange.com](mailto:printer@gofreerange.com), or [filing an issue here](/freerange/printer/issues). If it's something that other people might find useful, we'll update the wiki accordingly.
+**A:** Feel free to ask other questions by getting in touch on [the Google Group](http://groups.google.com/group/gfr-printer), or [filing an issue here](/freerange/printer/issues). If it's something that other people might find useful, we'll update the wiki accordingly.
