@@ -27,7 +27,7 @@ As long as you can get that to work, the hardware that it is running on is unimp
 Regardless, to control the darkness of the printing, for the moment you need to modify the `type` which your printer reports as in the [Arduino sketch](https://github.com/freerange/printer/blob/master/printer.ino#L13) to include a heat time parameter.
 
 * For version 4.0, a heat time of 240 seems to work well -- set the type to `A2-raw.240`
-* For version 2.2, a heat time of 150 is find -- set the type to `A2-raw.150`
+* For version 2.2, a heat time of 150 is fine -- set the type to `A2-raw.150`
 
 ### Q: I have a question that you haven't answered.
 
