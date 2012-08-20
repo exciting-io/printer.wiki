@@ -4,9 +4,11 @@ Feel free to ask other questions by posting to [the Google Group](http://groups.
 
 **A:** This is a great question. I don't have an answer for you either, except that I think the software and tools presented here provide a good foundation to make answering that question easier.
 
-### Q: Does this only work with the Adafruit printers?
+### Q: I have a different kind of printer - can I still use it with this?
 
-**A:** The software is printer-agnostic, and in theory any printer can be supported. As long as it identifies its type in the `Accept` header (e.g. `application/vnd.freerange.printer.A2-raw`, or `application/vnd.freerange.printer.CBM231`), then the data that the printer is sent can be tailor for that specific printer model. This is achieved by passing the pixel data through different [`PrintProcessor` subclasses](https://github.com/freerange/printer/tree/master/lib/print_processor) depending on that printer type.
+**A:** The short answer is yes, it's possible, but not without some work. The software is printer-agnostic, and in theory any printer can be supported. However, it's likely that you'll need to write some software yourself, to translate the pixel map into appropriate data (normally serial control codes) for your specific model of printer.
+
+As long as it identifies its type in the `Accept` header (e.g. `application/vnd.freerange.printer.A2-raw`, or `application/vnd.freerange.printer.type-of-your-printer`), and there's a corresponding `PrinterProcessor` implementation, then the data that the printer is sent can be tailor for that specific printer model. This is achieved by passing the pixel data through different [`PrintProcessor` subclasses](https://github.com/freerange/printer/tree/master/lib/print_processor) depending on that printer type.
 
 At the moment, the only `PrintProcessor` implementations are for the `A2` printer that is commonly available. However, it should be simple to write others, and if you do, please submit a pull request!
 
