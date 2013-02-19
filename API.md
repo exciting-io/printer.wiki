@@ -22,7 +22,7 @@ If you make the request programmatically, you’ll probably be returned a JSON o
 
     # Generate a simple html page
     $ cat > /tmp/printer-test.html
-    <html><head></head><body><h1>Printer test page</h1></body>
+    <html><head></head><body><h1>Printer test page</h1></body></html>
     <ctrl-d to escape>
 
     # Send the content of the html to the printer preview
