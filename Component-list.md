@@ -104,5 +104,5 @@ We've looked at what discounts we might be able to achieve buying in bulk, but i
 
 As mentioned above, we are investigating producing a self-contained Arduino shield which has all of the required components on it, which might be able to slightly reduce the overall cost for you, and hugely increase the convenience of plugging it together.
 
-[Print Processor]: https://github.com/freerange/printer/blob/master/lib/print_processor/a2_raw.rb
+[Print Processor]: https://github.com/freerange/printer/blob/master/lib/printer/print_processor/a2_raw.rb
 [Sketch]: https://github.com/freerange/printer/blob/master/printer.ino
