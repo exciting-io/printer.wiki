@@ -43,9 +43,9 @@ Arduino also make a combined Ardunio + Ethernet + SD card board, which is more c
 * [Adafruit](http://www.adafruit.com/products/418)
 * [Cool Components](http://www.oomlout.co.uk/arduino-ethernet-board-p-259.html)
 * [Proto-PIC](http://proto-pic.co.uk/arduino-ethernet-without-poe/)
-* [RS Electronics](http://uk.rs-online.com/web/p/microcontroller-processor/7485313/)
+* [RS Components](http://uk.rs-online.com/web/p/microcontroller-processor/7485313/)
 
-This board should cost around $65 or £42 (though RS seem to have it for £33 at the moment).
+This board should cost around $65 or £42 (though RS Components seem to have it for £33 at the moment).
 
 ### Other boards and controllers
 
