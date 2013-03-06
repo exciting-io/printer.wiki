@@ -100,7 +100,7 @@ So, to buy everything required, it will cost you:
 * $50 (printer), $65 (Arduino Ethernet), $10 (power supply), $15 (other components) = $140
 * £35 (printer), £33 (Arduino Ethernet), £10 (power supply), £10 (other components) = £88
 
-We've looked at what discounts we might be able to achieve buying in bulk, but it only really affects the "other components" figure but a few dollars/pounds. We would also need to charge VAT (where applicable) on whatever we sell, potentially adding another 20% to the cost to you.
+We've looked at what discounts we might be able to achieve buying in bulk, but it only really affects the "other components" figure by a few dollars/pounds. We would also need to charge VAT (where applicable) on whatever we sell, potentially adding another 20% to the cost to you.
 
 As mentioned above, we are investigating producing a self-contained Arduino shield which has all of the required components on it, which might be able to slightly reduce the overall cost for you, and hugely increase the convenience of plugging it together.
 
