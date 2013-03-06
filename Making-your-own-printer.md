@@ -133,7 +133,7 @@ This is what your finished board should look like.
 [[/images/20_finished_board.jpg]]
 [[/images/21_finished_board_overhead.jpg]]
 
-
+<a name="connecting-to-the-arduino"/>
 Connecting to the Arduino
 ----------------------
 
