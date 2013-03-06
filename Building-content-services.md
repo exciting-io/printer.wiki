@@ -117,7 +117,7 @@ For example, if I people to send messages to "lazyatom", and my print URL was `h
 
 ### Posting urls for printing
 
-When the friend of a printer own sends them a message, the content of that message is saved by the application, and associated with the nickname/print URL record. Immediately after saving this data, the application sends a request to the print URL in roughly the following form:
+When the friend of a printer owner sends them a message, the content of that message is saved by the application, and associated with the nickname/print URL record. Immediately after saving this data, the application sends a request to the print URL in roughly the following form:
 
     POST http://printer.backend.server/print/abc123
          url=http://printer-mail.server/message/457345
