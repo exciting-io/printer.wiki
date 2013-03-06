@@ -30,7 +30,7 @@ I have run [the sketch][Sketch] against an Arduino Uno + Ethernet Shield, and an
 * Cool Components [Arduino](http://www.coolcomponents.co.uk/catalog/arduino-revision-p-583.html) + [Shield](http://www.coolcomponents.co.uk/catalog/ethernet-shield-without-p-577.html)
 * Oomlout [Arduino](http://www.oomlout.co.uk/arduino-usb-uno-p-252.html) + [Shield](http://www.oomlout.co.uk/ethernet-shield-for-arduino-p-188.html)
 * Proto-PIC [Arduino](http://proto-pic.co.uk/arduino-uno/) + [Shield](http://proto-pic.co.uk/arduino-ethernet-shield-rev3-without-poe-module/)
-* RS Components [Arduino](http://uk.rs-online.com/web/p/microcontroller-processor/7154081/) + [Shield](http://uk.rs-online.com/web/p/microcontroller-processor/7485293/)
+* RS Components [Arduino](http://uk.rs-online.com/web/p/microcontroller-processor/7154081/) + [Shield](http://uk.rs-online.com/web/p/processor-microcontroller-development-kits/7697415/)
 
 This costs around $30 or £20 for the most recent Uno, and $45 or £35 for the ethernet shield. For both, thats $75 or £55 in total.
 
