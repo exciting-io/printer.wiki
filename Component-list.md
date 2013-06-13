@@ -66,7 +66,7 @@ If you bought the Adafruit printer starter or IoT printer kits, you'll already h
 
 You shouldn't expect to pay more than $10 or £10 for this.
 
-### The rest: LEDs, resistors, buttons ($15/£10)
+### The rest: LEDs, resistors, buttons, SD card ($15/£10)
 
 We are investigating the possibilities of making an Arduino shield that will replace all of this, but in the meantime (or if you want to do it yourself), here's the other electronic miscellanea you'll need.
 
@@ -74,6 +74,7 @@ The building instructions requires a handful of LEDs, resistors and wires. If yo
 
 You'll need:
 
+* 1 x Micro SD card (to fit in the Ethernet shield or Arduino Ethernet)
 * 1 x Green LED
 * 1 x Amber LED
 * 1 x Red LED
@@ -92,13 +93,13 @@ Note that not every product is available from every supplier; below are really j
 * Cool Components [LEDS](http://www.coolcomponents.co.uk/catalog/green-p-214.html), [Resistors](http://www.coolcomponents.co.uk/catalog/resistor-total-p-612.html), [Wires](http://www.coolcomponents.co.uk/catalog/jumper-wires-male-male-p-175.html), [Buttons](http://www.coolcomponents.co.uk/catalog/switch-mini-tactile-p-202.html), [Breadboard](http://www.coolcomponents.co.uk/catalog/breadboard-deluxe-p-720.html), [Headers](http://www.coolcomponents.co.uk/catalog/header-right-angle-pinmale-p-570.html)
 * Proto-PIC [LEDS](http://proto-pic.co.uk/5mm-green-led-diffused/), [Resistors](http://proto-pic.co.uk/560-ohm-1-4-watt-pth/), [Wires](http://proto-pic.co.uk/jumper-wires-standard-7-m-m-pack-of-30/), [Buttons](http://proto-pic.co.uk/mini-push-button-switch/), [Breadboard](http://proto-pic.co.uk/half-size-breadboard/), [Headers](http://proto-pic.co.uk/break-away-headers-right-angle/)
 
-Total - $140/£88
+Total - $145/£91
 -----
 
 So, to buy everything required, it will cost you:
 
-* $50 (printer), $65 (Arduino Ethernet), $10 (power supply), $15 (other components) = $140
-* £35 (printer), £33 (Arduino Ethernet), £10 (power supply), £10 (other components) = £88
+* $50 (printer), $65 (Arduino Ethernet), $10 (power supply), $20 (other components) = $145
+* £35 (printer), £33 (Arduino Ethernet), £10 (power supply), £13 (other components) = £91
 
 We've looked at what discounts we might be able to achieve buying in bulk, but it only really affects the "other components" figure by a few dollars/pounds. We would also need to charge VAT (where applicable) on whatever we sell, potentially adding another 20% to the cost to you.
 
