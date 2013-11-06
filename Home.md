@@ -1,9 +1,9 @@
-Welcome to the [Printer](https://github.com/lazyatom/printer) wiki!
+Welcome to the [Printer](https://github.com/exciting-io/printer) wiki!
 
-This project is a **toolkit for exploring the possibilities of connecting small physical printers to internet services**. It makes it easy to send small, designed pieces of content to connected devices anywhere in the world. Read more on the [project page](http://gofreerange.com/printer) or the [introductory blog post](http://gofreerange.com/hello-printer).
+This project is a **toolkit for exploring the possibilities of connecting small physical printers to internet services**. It makes it easy to send small, designed pieces of content to connected devices anywhere in the world. Read more on the [project page](http://exciting.io/printer) or the [introductory blog post](http://exciting.io/2012/04/12/hello-printer/).
 
 ### Contribute!
-We're really interested in making this more reliable and incorporating whatever improvements and ideas you might have. Submit a pull request, [file an issue](https://github.com/lazyatom/printer/issues) or just [get in touch on the Google Group](http://groups.google.com/group/gfr-printer)!
+We're really interested in making this more reliable and incorporating whatever improvements and ideas you might have. Submit a pull request, [file an issue](https://github.com/exciting-io/printer/issues) or just [get in touch on the Google Group](http://groups.google.com/group/gfr-printer)!
 
 ### Some [frequently asked questions](wiki/Frequently-Asked-Questions)
 If you're not sure what the point is, or you're building a printer and are seeing an issue, this is a good place to check first.
@@ -22,4 +22,4 @@ One of the distinguishing features of this project is that it doesn't require a 
 
 [[images/35_message_arrives.JPG]]
 
-If you've got any questions or problems, punt them over to [the Google Group](http://groups.google.com/group/gfr-printer), or [create a new issue](https://github.com/lazyatom/printer/issues).
+If you've got any questions or problems, punt them over to [the Google Group](http://groups.google.com/group/gfr-printer), or [create a new issue](https://github.com/exciting-io/printer/issues).

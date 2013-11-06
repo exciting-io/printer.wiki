@@ -6,7 +6,7 @@ Preview
 
 To preview, you make a simple request:
 
-    GET http://printer.gofreerange.com/preview?url=<url>
+    GET http://printer.exciting.io/preview?url=<url>
 
 A `url` parameter can be sent as either a `GET` or a `POST` request.
 
@@ -26,20 +26,20 @@ If you make the request programmatically, you’ll probably be returned a JSON o
     <ctrl-d to escape>
 
     # Send the content of the html to the printer preview
-    $ curl http://printer.gofreerange.com/preview --data-urlencode content@/tmp/printer-test.html
+    $ curl http://printer.exciting.io/preview --data-urlencode content@/tmp/printer-test.html
     # or
-    $ curl http://printer.gofreerange.com/preview -F"content=</tmp/printer-test.html"
-    {"location":"http://printer.gofreerange.com/preview/pending/<id-here>"}
+    $ curl http://printer.exciting.io/preview -F"content=</tmp/printer-test.html"
+    {"location":"http://printer.exciting.io/preview/pending/<id-here>"}
 
     # Finally, visit the location returned in the JSON response above, e.g.
-    $ open http://printer.gofreerange.com/preview/pending/<id-here>
+    $ open http://printer.exciting.io/preview/pending/<id-here>
 
 Printing
 --------
 
 To print a page, you need to make a very similar request:
 
-    GET http://printer.gofreerange.com/print/<printer_id>?url=<url>
+    GET http://printer.exciting.io/print/<printer_id>?url=<url>
 
 The server will process the page at that URL, and in a short while (normally less than a minute) it will be available for the printer with that `ID` to download.
 
@@ -62,6 +62,6 @@ Of course, if you know how to install more fonts, you can always run your own co
 Alternatively, if you want to improve phantomjs to use web-fonts, then I’d greatly appreciate it!
 
 
-[stylesheet]: http://printer.gofreerange.com/stylesheets/print.css
+[stylesheet]: http://printer.exciting.io/stylesheets/print.css
 [phantomjs]: http://phantomjs.org
-[my source code is available]: https://github.com/freerange/printer
+[my source code is available]: https://github.com/exciting-io/printer

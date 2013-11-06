@@ -1,6 +1,6 @@
 While all the software architecture is really nice and all that, it's all pointless without engaging, interesting, useful and fun content to be printed.
 
-(If you haven't already looked at the general system architecture, [please take a look](https://github.com/freerange/printer/wiki/Architecture); it will make some of this make more sense.)
+(If you haven't already looked at the general system architecture, [please take a look](https://github.com/exciting-io/printer/wiki/Architecture); it will make some of this make more sense.)
 
 The beauty of this software is that it's very simple to turn content into printouts; you just need to produce some HTML, and the printer system will take care of the rest. But even with that said, there are a few things to be aware of that will make your life easier.
 
@@ -9,7 +9,7 @@ Printing from a static page
 
 The simplest possible _content service_ isn't even an application -- it's just a static HTML page that includes some Javascript from the _printer backend_.
 
-The backend provides one such page, called [sample.html](http://printer.gofreerange.com/sample.html)
+The backend provides one such page, called [sample.html](http://printer.exciting.io/sample.html)
 
 
 ```html
@@ -17,8 +17,8 @@ The backend provides one such page, called [sample.html](http://printer.gofreera
 <html class="no-js" lang="en">
   <head>
     <script src="http://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
-    <!-- 1. --> <link rel="stylesheet" href="http://printer.gofreerange.com/stylesheets/print.css" type="text/css" media="screen" title="no title" charset="utf-8">
-    <!-- 2. --> <script src="http://printer.gofreerange.com/javascripts/printer.js" type="text/javascript" charset="utf-8"></script>
+    <!-- 1. --> <link rel="stylesheet" href="http://printer.exciting.io/stylesheets/print.css" type="text/css" media="screen" title="no title" charset="utf-8">
+    <!-- 2. --> <script src="http://printer.exciting.io/javascripts/printer.js" type="text/javascript" charset="utf-8"></script>
     <script type="text/javascript" charset="utf-8">
       $(function() {
         $("#previewPage").click(Printer.previewPage);
@@ -88,7 +88,7 @@ You can also use this `preview` class to show elements while designing (such as 
 
 Since there's no way for the printer backend to request your local HTML page, we can send the content to it using the javascript in [printer.js][]. This provides two functions -- `Printer.previewPage` and `Printer.printPage` -- which you can connect to links or buttons on your page.
 
-(If you are running your own print backend, or a local one, you can also change the value of `Printer.backendUrl` to point to your server. The default is `http://printer.gofreerange.com`.)
+(If you are running your own print backend, or a local one, you can also change the value of `Printer.backendUrl` to point to your server. The default is `http://printer.exciting.io`.)
 
 The `Printer.previewPage` function simply posts the entire content of the current page to the backend server, and then redirects you to the preview page (which will reload until the preview is ready). This is a good way of checking how fonts will appear during the rasterisation process.
 
@@ -104,14 +104,14 @@ Printing from a static HTML page is great, but it's not exactly interesting. Muc
 
 The [printer-mail](http://printer-mail.herokuapp.com) application is a very simple example of such an application. It lets people send 'messages' to other people's printers.
 
-The [README on github](https://github.com/freerange/printer-mail) gives a reasonable overview of how the software works, but in a nutshell there are two distingushing features from our simple page above:
+The [README on github](https://github.com/exciting-io/printer-mail) gives a reasonable overview of how the software works, but in a nutshell there are two distingushing features from our simple page above:
 
 * The application stores *print URLs*
 * The application posts a *url* to the backend, rather than HTML content
 
 ### Storing print URLs
 
-In order to use the application, printer owners must "register", which in this case means finding out your print URL (if you have a printer connected to the `printer.gofreerange.com` backend, you can find your URL by visiting http://printer.gofreerange.com/my-printer), and then using a form to store this along with a "nickname" in a small database. This nickname is used to retrieve the print URL when friends visit the application.
+In order to use the application, printer owners must "register", which in this case means finding out your print URL (if you have a printer connected to the `printer.exciting.io` backend, you can find your URL by visiting http://printer.exciting.io/my-printer), and then using a form to store this along with a "nickname" in a small database. This nickname is used to retrieve the print URL when friends visit the application.
 
 For example, if I people to send messages to "lazyatom", and my print URL was `http://printer.backend.server/print/abc123`, then I'd use both those values in the registration.
 
@@ -140,7 +140,7 @@ Thankfully, it's only slightly more work to remove our friends from the printing
 
 The [printer-weather](http://printer-weather.herokuapp.com) application is a very simple demonstration of exactly this. For every printer than is registered with it, a custom weather forecast is prepared and downloaded by the printer at 8am sharp, every day.
 
-You can [view the source](https://github.com/freerange/printer-weather) to find out more about how it's put together, but there is only one significant difference between it and the mail and paint examples above:
+You can [view the source](https://github.com/exciting-io/printer-weather) to find out more about how it's put together, but there is only one significant difference between it and the mail and paint examples above:
 
 * automatic scheduling of print URL posting
 
@@ -155,7 +155,7 @@ When the scheduler wakes up, for every record in the database, it sends a reques
     POST http://whatever.printer.backend/print/:printer-id
          url=http://weather.service.host/jobs/:job-id
 
-When a backend server requests `http://weather.service.host/jobs/:job-id`, the appropriate record is loaded from the database, and the IP is used by [the (extremely hacky) weather code](https://github.com/freerange/printer-weather/blob/master/weather.rb) to ultimately produce some weather data, which is finally rendered in HTML (with icons drawn in HTML5 canvas tags -- fancy).
+When a backend server requests `http://weather.service.host/jobs/:job-id`, the appropriate record is loaded from the database, and the IP is used by [the (extremely hacky) weather code](https://github.com/exciting-io/printer-weather/blob/master/weather.rb) to ultimately produce some weather data, which is finally rendered in HTML (with icons drawn in HTML5 canvas tags -- fancy).
 
 The backend then dutifully consumes the content and hands it off the appropriate printer as before.
 
@@ -171,5 +171,5 @@ The only limit is your imagination and creativity, and your ability to turn that
 
 Now get to it!
 
-[print.css]: http://printer.gofreerange.com/stylesheets/print.css
-[printer.js]: http://printer.gofreerange.com/javascripts/printer.js
+[print.css]: http://printer.exciting.io/stylesheets/print.css
+[printer.js]: http://printer.exciting.io/javascripts/printer.js

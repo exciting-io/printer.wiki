@@ -2,7 +2,7 @@ So, you want to make your own printer? Great stuff.
 
 There are plenty of ways of putting one together with various different Arduinos (or indeed other controller boards), but this guide will use the simplest configuration. If you have more Arduino experience, feel free to adapt this to your own components.
 
-**If you're interested in buying a kit, or borrowing one of the [Go Free Range](http://gofreerange.com) printers, then visit [the project page](http://gofreerange.com/printer) for more information.**
+**If you're interested in buying a kit, or borrowing one of the [Exciting.io](http://exciting.io) printers, then visit [the project page](http://exciting.io/printer) for more information.**
 
 Components
 ---------
@@ -45,7 +45,7 @@ Load the sketch
 
 You'll need to load the printer software (the 'sketch' in Arduino parlance) onto the Arduino.
 
-You can [find the sketch here](https://github.com/freerange/printer/blob/master/printer.ino)
+You can [find the sketch here](https://github.com/exciting-io/printer/blob/master/printer.ino)
 
 [[/images/arduino_sketch.png]]
 
@@ -181,7 +181,7 @@ Testing a printout
 
 Hopefully your printer is now happily connected to the backend server. Let's get printing things!
 
-The first thing to do is determine your printer URL. Visit the backend server at [http://printer.gofreerange.com/my-printer](http://printer.gofreerange.com/my-printer) and you should see the information about your printer.
+The first thing to do is determine your printer URL. Visit the backend server at [http://printer.exciting.io/my-printer](http://printer.exciting.io/my-printer) and you should see the information about your printer.
 
 [[/images/30_printer_url.png]]
 
@@ -195,7 +195,7 @@ Register your printer with a nickname, and paste the print URL below it. You can
 
 [[/images/32_register_printer.png]]
 
-Once your printer is registered, you (or other people) can send messages to it by visiting the URL like [http://printer-mail.herokuapp.com/send/freerange](http://printer-mail.herokuapp.com/send/freerange).
+Once your printer is registered, you (or other people) can send messages to it by visiting the URL like [http://printer-mail.herokuapp.com/send/exciting](http://printer-mail.herokuapp.com/send/exciting).
 
 [[/images/33_send_message.png]]
 
