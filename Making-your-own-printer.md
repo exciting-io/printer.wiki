@@ -2,7 +2,7 @@ So, you want to make your own printer? Great stuff.
 
 There are plenty of ways of putting one together with various different Arduinos (or indeed other controller boards), but this guide will use the simplest configuration. If you have more Arduino experience, feel free to adapt this to your own components.
 
-**If you're interested in buying a kit, or borrowing one of the [Exciting.io](http://exciting.io) printers, then visit [the project page](http://exciting.io/printer) for more information.**
+**At the moment, we're not offering kits for sale or loan; if you're interested in buying a kit, or borrowing one of the [Exciting.io](http://exciting.io) printers, then please [join the mailing list](http://so.exciting.io/mailing-list) or [email us](mailto:printer@exciting.io).**
 
 Components
 ---------
