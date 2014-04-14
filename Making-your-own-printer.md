@@ -169,7 +169,7 @@ And then connect the cables to the headers (or wires) on the board. Make sure to
 
 [[/images/28_printer_cables_in_board.jpg]]
 
-Finally, plug in an ethernet cable which is connected to your network, plug in the power, and after a few seconds while everything initialises, you should be ready to go!
+Finally, plug in an ethernet cable which is connected to your network, plug in the power, and after a few seconds while everything initialises, you should be ready to go! **Make sure you plug in the power supply; your USB connect does not have enough current for the thermal printer component.**
 
 [[/images/29_powered_on_and_ready.jpg]]
 
