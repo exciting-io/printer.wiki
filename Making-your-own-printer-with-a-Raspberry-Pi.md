@@ -3,7 +3,7 @@ Making a printer with a Raspberry Pi is really easy, both in terms of hardware _
 
 ## Components
 
-### Raspberry P
+### Raspberry Pi
 
 Any version will do, as long as it has networking (so version B, through B+ and all the way to Raspberry Pi 3 and even the Raspberry Pi Zero if you've configured a wireless connection via USB...).
 
