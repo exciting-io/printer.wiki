@@ -24,7 +24,7 @@ The backend provides one such page, called [sample.html](http://printer.exciting
         $("#previewPage").click(Printer.previewPage);
         $("#printPage").click(function() {
           var printerID = prompt("Enter the ID of the printer to target");
-          Printer.printPage(printerID, function(result) {
+          Printer.printPage(printerUrl, function(result) {
             if (result.response == "ok") {
               alert("Page successfully sent for printing");
             } else {
@@ -92,7 +92,7 @@ Since there's no way for the printer backend to request your local HTML page, we
 
 The `Printer.previewPage` function simply posts the entire content of the current page to the backend server, and then redirects you to the preview page (which will reload until the preview is ready). This is a good way of checking how fonts will appear during the rasterisation process.
 
-The `Printer.printPage` expects a printer ID and a callback, which is passed through to jQuery's ajax mechanism. It also posts the page content to the server at `Printer.backendURL`.
+The `Printer.printPage` expects a printer URL (e.g. `http://printer.exciting.io/print/<your printer id>`) and a callback, which is passed through to jQuery's ajax mechanism. It also posts the page content to the server at `Printer.backendURL`.
 
 In this way, you can design, preview and test-print HTML without needing to deploy any content to publicly-accessible servers.
 
